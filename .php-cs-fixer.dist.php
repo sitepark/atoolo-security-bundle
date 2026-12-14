@@ -10,6 +10,7 @@ $finder = (new \PhpCsFixer\Finder())
     ->notName('broken.access.php');
 
 return (new \PhpCsFixer\Config())
+    ->setUnsupportedPhpVersionAllowed(true)
     ->setCacheFile('var/cache/php-cs-fixer')
     ->setFinder($finder)
     ->setRules(['@PER-CS' => true]);
